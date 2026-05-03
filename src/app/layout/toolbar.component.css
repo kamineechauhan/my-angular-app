@@ -1,0 +1,52 @@
+.toolbar {
+  display: flex;              /* 🔥 MAIN FIX */
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 60px;
+  background: #ffffff;
+  padding: 0 20px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* LEFT */
+.left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.avatar {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+}
+
+/* CENTER */
+.center {
+  flex: 1;
+  margin: 0 20px;
+}
+
+.center input {
+  width: 100%;
+  padding: 6px 10px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+}
+
+/* RIGHT */
+.right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.btn {
+  background: green;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 20px;
+}

@@ -1,0 +1,98 @@
+/* Sidebar container */
+.sidebar {
+  width: 220px;
+   height: 100vh;   /* 🔥 MUST */
+   background: #fff;
+   padding: 20px;
+   display: flex;
+   flex-direction: column;
+   justify-content: space-between; /* 🔥 push logout bottom */
+}
+
+/* Profile
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 30px;
+  font-weight: 500;
+}
+ */
+.avatar {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+}
+
+/* Menu */
+.menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  flex: 1;
+  overflow-y: auto;   /* ✅ scroll fix */
+}
+
+.menu li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  margin-bottom: 8px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+  color: #444;
+}
+
+/* Hover */
+.menu li:hover {
+  background: #e9edf5;
+}
+
+/* Active */
+.menu li.active {
+  background: #dfe9ff;
+  color: #2f6fed;
+  font-weight: 600;
+}
+
+/* Icons */
+.icon {
+  font-size: 16px;
+}
+
+/* ✅ Logout button (bottom fix) */
+.logout-btn {
+  margin-top: auto;
+  padding: 10px;
+  border: none;
+  background: #ff4d4f;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.logout-btn:hover {
+  background: #d9363e;
+}
+
+/* Footer */
+.footer {
+  background: #fff;
+  padding: 12px;
+  border-radius: 10px;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.footer h4 {
+  margin: 0;
+}
+
+.footer p {
+  margin: 5px 0 0;
+  font-size: 12px;
+  color: #888;
+}

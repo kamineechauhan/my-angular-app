@@ -1,0 +1,67 @@
+<div class="dashboard">
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <h2>Dashboard</h2>
+
+    <div class="top-actions">
+      <button class="add-btn" (click)="addWidget()">+ Add Widget</button>
+
+      <!-- ✅ Logout Button -->
+      <button class="logout-btn" (click)="logout()">🚪 Logout</button>
+    </div>
+  </div>
+
+  <!-- TOP CARDS -->
+  <div class="cards">
+
+    <!-- Company Facts -->
+    <div class="card">
+      <h3>Company Facts</h3>
+      <canvas baseChart
+              [data]="barChartData"
+              [options]="barChartOptions"
+              [type]="'bar'">
+      </canvas>
+    </div>
+
+    <!-- Statistics -->
+    <div class="card">
+      <h3>Statistics</h3>
+      <canvas baseChart
+              [data]="pieChartData"
+              [options]="pieChartOptions"
+              [type]="'doughnut'">
+      </canvas>
+    </div>
+
+  </div>
+
+  <!-- RISKS & ACTIONS -->
+  <div class="cards">
+
+    <!-- Assigned Risks -->
+    <div class="card">
+      <h3>Assigned Risks</h3>
+
+      <p *ngIf="risks.length === 0">No risks assigned</p>
+
+      <ul *ngIf="risks.length > 0">
+        <li *ngFor="let r of risks">{{ r }}</li>
+      </ul>
+    </div>
+
+    <!-- Assigned Actions -->
+    <div class="card">
+      <h3>Assigned Action Items</h3>
+
+      <p *ngIf="actions.length === 0">No action items assigned</p>
+
+      <ul *ngIf="actions.length > 0">
+        <li *ngFor="let a of actions">{{ a }}</li>
+      </ul>
+    </div>
+
+  </div>
+
+</div>

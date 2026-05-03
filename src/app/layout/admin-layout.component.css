@@ -1,0 +1,24 @@
+/* Remove default spacing */
+body {
+  margin: 0;
+}
+
+/* Toolbar already full width */
+
+/* Below layout */
+.layout {
+  display: flex;
+  height: calc(100vh - 60px); /* subtract toolbar height */
+}
+
+/* Sidebar */
+app-sidebar {
+  width: 240px;
+}
+
+/* Dashboard area */
+.content {
+  flex: 1;
+  padding: 20px;
+  background: #f5f6fa;
+}

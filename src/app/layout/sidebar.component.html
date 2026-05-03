@@ -1,0 +1,40 @@
+<div class="sidebar">
+
+<!--  &lt;!&ndash; Profile &ndash;&gt;-->
+<!--  <div class="profile">-->
+<!--    <img src="https://i.pravatar.cc/40" class="avatar">-->
+<!--    <span>{{userName}}</span>-->
+<!--  </div>-->
+
+  <!-- Menu -->
+  <ul class="menu">
+
+    <li
+      routerLink="/app/dashboard"
+      routerLinkActive="active"
+      [routerLinkActiveOptions]="{exact:true}">
+      📊 Dashboard
+    </li>
+
+    <li routerLink="/app/people" routerLinkActive="active">
+      👥 People
+    </li>
+
+    <li routerLink="/app/projects" routerLinkActive="active">
+      📁 Projects
+    </li>
+
+    <li routerLink="/app/calendar" routerLinkActive="active">
+      📅 Calendar
+    </li>
+
+    <li routerLink="/app/reports" routerLinkActive="active">
+      📄 Reports
+    </li>
+
+  </ul>
+
+  <!-- Logout -->
+  <button class="logout-btn" (click)="logout()">🚪 Logout</button>
+
+</div>

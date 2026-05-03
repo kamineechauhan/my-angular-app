@@ -1,0 +1,48 @@
+<div class="login-wrapper">
+
+  <!-- Logo / Title -->
+  <div class="logo-section">
+    <h1>CAMIOCA</h1>
+    <p>Intelligent Service</p>
+  </div>
+
+  <!-- Login Card -->
+  <div class="login-card">
+
+    <h3>Welcome back!</h3>
+
+    <form [formGroup]="loginForm" (ngSubmit)="onLogin()">
+
+      <!-- Email -->
+      <label>Email address</label>
+      <input
+        type="email"
+        placeholder="example@mail.com"
+        formControlName="email" />
+
+      <!-- Password -->
+      <label>Password</label>
+      <div class="password-box">
+        <input
+          [type]="showPassword ? 'text' : 'password'"
+          placeholder="Password"
+          formControlName="password" />
+        <span (click)="togglePassword()">👁️</span>
+      </div>
+
+      <small>
+        Use at least 8 characters with 1 number, and one special character.
+      </small>
+
+      <!-- Button -->
+      <button type="submit">LOG IN</button>
+
+      <a class="forgot">Forgot password?</a>
+
+    </form>
+
+    <p class="error">{{ errorMsg }}</p>
+
+  </div>
+
+</div>
